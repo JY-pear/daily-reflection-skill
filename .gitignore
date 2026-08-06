@@ -1,0 +1,12 @@
+# Local backups and editor files
+*.bak.*
+*.tmp
+*.swp
+.DS_Store
+Thumbs.db
+
+# Generated reflection data should not enter the skill repository
+reflections/
+daily-reflections/
+personal-patterns.*
+
