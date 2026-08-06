@@ -1,0 +1,4 @@
+interface:
+  display_name: "每日反思 · 元认知教练"
+  short_description: "把每日真实经历转化为证据驱动、可验证且能够长期追踪的成长实验"
+  default_prompt: "Use $daily-reflection to guide my reflection for today."
